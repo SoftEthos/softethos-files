@@ -21,7 +21,7 @@ Test with disposable notes and files. Attachments and text share a single notebo
 
 Choose one way to run the app. Both builds include the desktop, CLI and MCP server.
 
-- **Installer** — In the download folder, run `sudo apt install ./softethos-files_0.5.0~alpha.14_amd64.deb`. Read the proposed changes. Open **SoftEthos Files** from the app menu.
+- **Installer** — In the download folder, run `sudo apt install ./softethos-files_0.5.0.alpha.14_amd64.deb`. Read the proposed changes. Open **SoftEthos Files** from the app menu.
 - **Portable** — Extract the archive somewhere permanent. In that folder run `./register-notebooks` once without sudo for the icon, dock shortcuts and double-click support. Run `./softethos-files`. If you only want to try the app, you may skip registration.
 
 Choose **New Notebook**, select a local folder and type **Long View**. The app adds `.bfiles`. The picker starts in Documents if available, then remembers the last folder you chose for this edition. **Open Notebook** reopens an existing file. Cancelling creates nothing.
