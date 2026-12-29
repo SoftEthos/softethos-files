@@ -1,5 +1,16 @@
 # SoftEthos Files
 
+<img src="notes-desktop/ui/icon.png" width="72" alt="SoftEthos Files icon">
+
+**[Download SoftEthos Files 0.5.0-alpha.14](https://github.com/SoftEthos/softethos-files/releases/tag/v0.5.0-alpha.14)** · [CLI and MCP](INTERFACES.md) · [For developers](EXTENDING.md)
+
+An experimental local notebook for text, photos and documents. No account required. The desktop app, command line, and MCP server use the same local notebook.
+
+![SoftEthos Files demonstration with fictional entries](docs/jane-smith.png)
+
+Looking for the simpler text-only release candidate? Try [SoftEthos Notes](https://github.com/SoftEthos/softethos-notes).
+
+
 **Experimental preview · 0.5.0-alpha.14 · Ubuntu 24.04 / Linux x86-64**
 
 Write it down first. Decide what it means later.
