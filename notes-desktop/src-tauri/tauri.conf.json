@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SoftEthos Files",
+  "identifier": "com.softethos.files",
+  "version": "0.5.0-alpha.14",
+  "build": {"frontendDist": "../ui"},
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{"label":"main","dragDropEnabled":false,"title":"SoftEthos Files","width":1060,"height":760,"minWidth":370,"minHeight":480}],
+    "security": {"csp":"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost; img-src 'self' blob:; object-src 'none'; frame-src 'none'; base-uri 'none'"}
+  },
+  "bundle":{"active":false,"icon":["../ui/icon.png"]}
+}

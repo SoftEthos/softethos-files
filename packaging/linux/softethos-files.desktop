@@ -1,0 +1,20 @@
+[Desktop Entry]
+Name=SoftEthos Files
+Comment=Keep notes and attachments in local notebooks (experimental)
+Type=Application
+Exec=softethos-files %f
+Icon=softethos-files
+Terminal=false
+StartupWMClass=Softethos-files
+MimeType=application/x-softethos-files;
+Categories=Office;
+Keywords=notes;entries;notebook;attachments;
+Actions=NewNotebook;OpenNotebook;
+
+[Desktop Action NewNotebook]
+Name=New Notebook…
+Exec=softethos-files --new-notebook
+
+[Desktop Action OpenNotebook]
+Name=Open Notebook…
+Exec=softethos-files --open-notebook

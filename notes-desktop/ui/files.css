@@ -1,0 +1,29 @@
+#pickFile{padding:8px;color:var(--muted);height:36px}
+#pickFile:hover{color:var(--green)}
+#pickFile:disabled,.fileExport:disabled,#fileCancel:disabled{opacity:.55}
+#capture.fileDrop{outline:2px dashed var(--green);outline-offset:3px;background:var(--tint)}
+#fileName{display:block;overflow-wrap:anywhere;font-weight:540;margin-top:14px}
+#fileConfirm p{color:var(--muted);margin:12px 0 20px}
+#fileConfirm form>div{justify-content:flex-end;gap:10px}
+#fileStart{background:var(--green);color:white;padding:8px 13px}
+#fileTransfer{order:2;display:flex;flex:none;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px;padding:5px 10px;background:var(--tint);border-radius:8px;font-size:13px}
+#fileTransfer.failed{background:#fff2eb;color:#973b25}
+#fileLabel{min-width:0;flex:1;overflow-wrap:anywhere;max-height:12vh;overflow-y:auto}
+#fileProgress{height:7px;accent-color:var(--green);width:clamp(66px,13vw,150px)}
+#fileTransfer button{padding:5px 8px;font-size:13px}
+.fileExport{display:inline-flex;font-size:13px;white-space:nowrap;margin-left:8px;padding:2px 7px;background:var(--tint)}
+.fileExport:hover,#fileTransfer button:hover{background:#e2f0eb}
+@media(max-width:500px){#capture{gap:5px}#fileProgress{order:1;width:100%}}
+
+.previewToggle{display:inline;color:var(--green);font:inherit;letter-spacing:inherit;white-space:pre-wrap;text-align:start;overflow-wrap:anywhere;padding:0;border-radius:3px;text-decoration:underline;text-decoration-color:#a3c7be;text-underline-offset:3px}
+.previewToggle:hover{text-decoration-color:currentColor}
+.previewToggle::after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 4px 4px 9px}
+.previewToggle[aria-expanded=true]::after{transform:rotate(225deg);margin-bottom:1px}
+article.row:has(>.imagePreview){flex-wrap:wrap;row-gap:8px}
+.imagePreview{flex:0 0 100%;color:var(--muted);font-size:14px;min-width:0;max-height:45vh;overflow:auto;background:var(--tint);border-radius:8px;padding:10px;text-align:center}
+.previewImage{display:block;max-width:100%;height:auto;margin:auto}
+.previewError{color:#973b25;background:#fff2eb}
+#current:has(>.imagePreview){max-height:54vh}
+#current>.imagePreview{margin-top:9px;max-height:36vh}
+@media(max-width:650px){.imagePreview{margin-top:8px}}
+@media(max-height:570px){.imagePreview,#current>.imagePreview{max-height:30vh}#current:has(>.imagePreview){max-height:43vh}}

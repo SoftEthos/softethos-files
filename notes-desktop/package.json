@@ -1,0 +1,8 @@
+{
+  "name": "softethos-files-ui",
+  "private": true,
+  "version": "0.5.0-alpha.14",
+  "license": "MIT",
+  "scripts": {"build":"tsc -p tsconfig.json"},
+  "devDependencies": {"typescript":"5.9.3"}
+}
